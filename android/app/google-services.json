@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1002868773851",
+    "project_id": "bloodconnect-c616e",
+    "storage_bucket": "bloodconnect-c616e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1002868773851:android:60644e62a64550d0fe4dfe",
+        "android_client_info": {
+          "package_name": "com.example.blood_donor_finder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDG5iZYQpqdtYw80RnokRI1hWLDY5S2MmY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
